@@ -1,0 +1,44 @@
+/* Lanternfall Duels shell: the whole game is drawn on the canvas;
+   this file only centres it on a harbour-night page. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #0a101d radial-gradient(1100px 620px at 50% -8%, #1c2c4c 0%, #0a101d 62%);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(201, 164, 77, 0.45);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  margin: 0;
+  color: rgba(244, 234, 210, 0.72);
+  font-size: 14px;
+  text-align: center;
+}
+kbd {
+  background: #23304a;
+  border: 1px solid #c9a44d;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  padding: 0 5px;
+  color: #ffd94d;
+  font-family: inherit;
+}
